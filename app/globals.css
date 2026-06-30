@@ -1,0 +1,167 @@
+@import "tailwindcss";
+@import "tw-animate-css";
+@import "shadcn/tailwind.css";
+
+@custom-variant dark (&:is(.dark *));
+
+@theme inline {
+    --font-heading: var(--font-sans);
+    --font-sans: var(--font-sans);
+    --color-sidebar-ring: var(--sidebar-ring);
+    --color-sidebar-border: var(--sidebar-border);
+    --color-sidebar-accent-foreground: var(--sidebar-accent-foreground);
+    --color-sidebar-accent: var(--sidebar-accent);
+    --color-sidebar-primary-foreground: var(--sidebar-primary-foreground);
+    --color-sidebar-primary: var(--sidebar-primary);
+    --color-sidebar-foreground: var(--sidebar-foreground);
+    --color-sidebar: var(--sidebar);
+    --color-chart-5: var(--chart-5);
+    --color-chart-4: var(--chart-4);
+    --color-chart-3: var(--chart-3);
+    --color-chart-2: var(--chart-2);
+    --color-chart-1: var(--chart-1);
+    --color-ring: var(--ring);
+    --color-input: var(--input);
+    --color-border: var(--border);
+    --color-destructive: var(--destructive);
+    --color-accent-foreground: var(--accent-foreground);
+    --color-accent: var(--accent);
+    --color-muted-foreground: var(--muted-foreground);
+    --color-muted: var(--muted);
+    --color-secondary-foreground: var(--secondary-foreground);
+    --color-secondary: var(--secondary);
+    --color-primary-foreground: var(--primary-foreground);
+    --color-primary: var(--primary);
+    --color-popover-foreground: var(--popover-foreground);
+    --color-popover: var(--popover);
+    --color-card-foreground: var(--card-foreground);
+    --color-card: var(--card);
+    --color-foreground: var(--foreground);
+    --color-background: var(--background);
+    --radius-sm: calc(var(--radius) * 0.6);
+    --radius-md: calc(var(--radius) * 0.8);
+    --radius-lg: var(--radius);
+    --radius-xl: calc(var(--radius) * 1.4);
+    --radius-2xl: calc(var(--radius) * 1.8);
+    --radius-3xl: calc(var(--radius) * 2.2);
+    --radius-4xl: calc(var(--radius) * 2.6);
+}
+
+:root {
+    /* CityPulse AI — light professional palette */
+    --background: oklch(0.97 0.005 250);        /* #F5F7FA light gray */
+    --foreground: oklch(0.18 0.02 265);          /* #111827 near-black */
+    --card: oklch(1 0 0);                         /* white */
+    --card-foreground: oklch(0.18 0.02 265);
+    --popover: oklch(1 0 0);
+    --popover-foreground: oklch(0.18 0.02 265);
+    --primary: oklch(0.52 0.22 265);             /* #2563EB blue */
+    --primary-foreground: oklch(1 0 0);
+    --secondary: oklch(0.95 0.005 250);
+    --secondary-foreground: oklch(0.18 0.02 265);
+    --muted: oklch(0.95 0.005 250);
+    --muted-foreground: oklch(0.52 0.015 260);   /* #6B7280 */
+    --accent: oklch(0.65 0.12 185);              /* #14B8A6 teal */
+    --accent-foreground: oklch(1 0 0);
+    --destructive: oklch(0.577 0.245 27.325);
+    --border: oklch(0.91 0.005 250);
+    --input: oklch(0.93 0.005 250);
+    --ring: oklch(0.52 0.22 265);
+    --chart-1: oklch(0.52 0.22 265);
+    --chart-2: oklch(0.65 0.12 185);
+    --chart-3: oklch(0.55 0.18 27);
+    --chart-4: oklch(0.6 0.15 140);
+    --chart-5: oklch(0.5 0.2 300);
+    --radius: 0.625rem;
+    --sidebar: oklch(1 0 0);                     /* white sidebar */
+    --sidebar-foreground: oklch(0.18 0.02 265);
+    --sidebar-primary: oklch(0.52 0.22 265);     /* blue active */
+    --sidebar-primary-foreground: oklch(1 0 0);
+    --sidebar-accent: oklch(0.95 0.005 250);
+    --sidebar-accent-foreground: oklch(0.18 0.02 265);
+    --sidebar-border: oklch(0.91 0.005 250);
+    --sidebar-ring: oklch(0.52 0.22 265);
+}
+
+.dark {
+    --background: oklch(0.13 0.015 265);
+    --foreground: oklch(0.95 0 0);
+    --card: oklch(0.18 0.015 265);
+    --card-foreground: oklch(0.95 0 0);
+    --popover: oklch(0.18 0.015 265);
+    --popover-foreground: oklch(0.95 0 0);
+    --primary: oklch(0.52 0.22 265);
+    --primary-foreground: oklch(1 0 0);
+    --secondary: oklch(0.22 0.015 265);
+    --secondary-foreground: oklch(0.95 0 0);
+    --muted: oklch(0.22 0.015 265);
+    --muted-foreground: oklch(0.62 0 0);
+    --accent: oklch(0.65 0.12 185);
+    --accent-foreground: oklch(1 0 0);
+    --destructive: oklch(0.55 0.22 27);
+    --border: oklch(1 0 0 / 10%);
+    --input: oklch(1 0 0 / 12%);
+    --ring: oklch(0.52 0.22 265);
+    --chart-1: oklch(0.52 0.22 265);
+    --chart-2: oklch(0.65 0.12 185);
+    --chart-3: oklch(0.55 0.18 27);
+    --chart-4: oklch(0.6 0.15 140);
+    --chart-5: oklch(0.5 0.2 300);
+    --sidebar: oklch(0.16 0.015 265);
+    --sidebar-foreground: oklch(0.95 0 0);
+    --sidebar-primary: oklch(0.52 0.22 265);
+    --sidebar-primary-foreground: oklch(1 0 0);
+    --sidebar-accent: oklch(0.22 0.015 265);
+    --sidebar-accent-foreground: oklch(0.85 0 0);
+    --sidebar-border: oklch(1 0 0 / 8%);
+    --sidebar-ring: oklch(0.52 0.22 265);
+}
+
+/* Mapbox map — keep below app overlays */
+.mapboxgl-map { z-index: 0; }
+
+/* Portal wrappers: Base UI uses FloatingUI internally — the portal div on
+   <body> gets data-floating-ui-portal; belt-and-suspenders against both names */
+[data-base-ui-portal],
+[data-floating-ui-portal] {
+  z-index: 9999 !important;
+}
+
+/* Mapbox hover popup — matches the app's light theme */
+.cp-popup .mapboxgl-popup-content {
+  padding: 8px 10px;
+  border-radius: 8px;
+  border: 1px solid oklch(0.91 0.005 250);
+  background: #fff;
+  box-shadow: 0 4px 16px rgba(0,0,0,.10);
+  font-family: inherit;
+}
+.cp-popup .mapboxgl-popup-tip { display: none; }
+
+.cp-popup-inner { font-size: 12px; line-height: 1.45; min-width: 110px; }
+.cp-popup-title { font-weight: 600; margin-bottom: 2px; color: #111827; }
+.cp-popup-priority { font-size: 11px; margin-bottom: 1px; }
+.cp-popup-borough { font-size: 11px; color: #6B7280; }
+.cp-popup-rec { font-size: 11px; color: #9CA3AF; font-style: italic; }
+
+/* Motion tokens */
+:root {
+  --duration-fast: 150ms;
+  --duration-base: 250ms;
+  --duration-slow: 350ms;
+  --ease-standard: cubic-bezier(0.4, 0, 0.2, 1);
+  --ease-enter: cubic-bezier(0, 0, 0.2, 1);
+  --ease-exit: cubic-bezier(0.4, 0, 1, 1);
+  --ease-spring: cubic-bezier(0.34, 1.56, 0.64, 1);
+}
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+  }
+  html, body {
+    @apply font-sans bg-background text-foreground;
+    height: 100dvh;
+    overflow: hidden;
+  }
+}
